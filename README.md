@@ -4,7 +4,6 @@ Exploratory analysis of the Online Retail II transaction dataset, examining reve
 
 - **Analysis period:** December 2009 to December 2010
 - **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
-- **Full report:** [Online_Retail_Data_Analysis_Report.pdf](./Online_Retail_Data_Analysis_Report.pdf)
 
 ## Objectives
 
