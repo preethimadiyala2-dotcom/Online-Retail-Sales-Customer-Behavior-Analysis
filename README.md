@@ -1,4 +1,4 @@
-# Online Retail II: Sales Analytics
+git add README.md# Online Retail II: Sales Analytics
 
 Exploratory analysis of the Online Retail II transaction dataset, examining revenue over time, geographic markets, product contribution and customer purchasing behaviour.
 
