@@ -94,6 +94,6 @@ Open `notebooks/online_retail_analysis.ipynb` and run all cells.
 
 ## Contact
 
-Your Name
-LinkedIn: https://www.linkedin.com/in/your-profile
-Email: your.email@example.com
+Preethi Madiyala
+
+Email:preethimadiyala2@gmail.com
